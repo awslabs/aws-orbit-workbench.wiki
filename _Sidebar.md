@@ -2,8 +2,8 @@
 
 # Table Of Content
 
-- [Home](../Home)
-- [Architecture](../Architecture)
-- [Contributing](../Contributing)
+- [Home](Home)
+- [Architecture](Architecture)
+- [Contributing](Contributing)
 - Integrations
-  - [Okta](../Okta-Integration)
+  - [Okta](Okta-Integration)
