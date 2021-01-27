@@ -7,3 +7,6 @@
 - [Contributing](Contributing)
 - Integrations
   - [Okta](Okta-Integration)
+- Development
+  - [Contribution Guide](Contributing)
+  - [CLI Development](CLI-Development)
