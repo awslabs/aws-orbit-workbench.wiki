@@ -5,8 +5,11 @@
 - [Home](Home)
 - [Architecture](Architecture)
 - [Contributing](Contributing)
-- Integrations
-  - [Okta](Okta-Integration)
-- Development
-  - [Contribution Guide](Contributing)
-  - [CLI Development](CLI-Development)
+## Integrations
+
+- [Okta](Okta-Integration)
+
+## Development
+
+- [Contribution Guide](Contributing)
+- [CLI](CLI-Development)
