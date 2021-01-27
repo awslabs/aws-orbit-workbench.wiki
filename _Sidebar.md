@@ -4,7 +4,8 @@
 
 - [Home](Home)
 - [Architecture](Architecture)
-- [Contributing](Contributing)
+- [Usage](Usage)
+
 ## Integrations
 
 - [Okta](Okta-Integration)
