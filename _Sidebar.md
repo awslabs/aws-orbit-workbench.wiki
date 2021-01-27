@@ -4,7 +4,19 @@
 
 - [Home](Home)
 - [Architecture](Architecture)
-- [Usage](Usage)
+
+## Administration & Deployment
+
+- [Deploy](Deploy)
+- [Destroy](Destroy)
+
+## Usage
+
+- [Deploy Custom Docker Imager](Deploy-Custom-Docker-Imager)
+ 
+## Plugins
+
+- [Amazon Redshift](Amazon-Redshift-Plugin)
 
 ## Integrations
 
