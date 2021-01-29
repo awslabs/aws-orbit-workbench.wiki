@@ -6,7 +6,7 @@ The CLI first deploys a small CloudFormation stack that includes: the Orbit Admi
 
 In order to deploy the environment from source control, a CodeArtifact Repository is utilized to store the CLI and SDK packages. During deployment these libraries are installed from this repository when the CodeBuild Project initializes and when the Docker images are built. As changes are made to the CLI or SDK these packages need to be pushed to the CodeArtifact Repository before executing the destroy/deploy operation.
 
-Scripts are provided to simplify initialization of the CodeArtifact Repository, building and pushing packages to the repository, enable login to the CodeArtifact Repository during Docker image builds. 
+Scripts are provided to simplify initialization of the CodeArtifact Repository, building and pushing packages to the repository, and enable login to the CodeArtifact Repository during Docker image builds. 
 
 
 ## Deploying from Source
