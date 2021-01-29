@@ -51,3 +51,8 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    ```
    orbit deploy -f dev-env-with-plugins.yaml -u [username] -p [password] --debug
    ```
+
+7. To list the Orbit environments
+   ```
+   orbit list env
+   ```
