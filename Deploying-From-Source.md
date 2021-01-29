@@ -40,6 +40,7 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    ```
 
 5. Deploy the Orbit Environment Stacks
+
    _The username/password here are for Dockerhub to avoid throttles_
    ```
    cd conf/
