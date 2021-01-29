@@ -4,7 +4,7 @@ The CLI is intended to be light weight with very few dependencies. In addition, 
 
 The CLI first deploys a small CloudFormation stack that includes: the Orbit Admin Role, a CodeBuild Project, S3 Bucket to store artifacts, and a KMS Key to encrypt artifacts. The CLI then uses the CodeBuild Project as a remote executor; handing off and monitoring the deploy/destroy operations. If the CLI is interrupted, the CodeBuild Project will continue executing.
 
-In order to deploy the environment from source control, a CodeArtifact Repository is utilized to store the CLI and SDK packages. During deployment these libraries are installed from this repository when the CodeBuild Project initializes and when the Docker images are built. As changes are made to the CLI or SDK these packages need to by pushed to the CodeArtifact Repository before executing the destroy/deploy operation.
+In order to deploy the environment from source control, a CodeArtifact Repository is utilized to store the CLI and SDK packages. During deployment these libraries are installed from this repository when the CodeBuild Project initializes and when the Docker images are built. As changes are made to the CLI or SDK these packages need to be pushed to the CodeArtifact Repository before executing the destroy/deploy operation.
 
 Scripts are provided to simplify initialization of the CodeArtifact Repository, building and pushing packages to the repository, enable login to the CodeArtifact Repository during Docker image builds. 
 
