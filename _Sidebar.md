@@ -1,6 +1,6 @@
 ![Logo](https://github.com/awslabs/aws-orbit-workbench/blob/main/images/landing-page/src/images/orbit1.png?raw=true "AWS Orbit Workbench")
 
-# Table Of Content
+# Table Of Contents
 
 - [Home](Home)
 - [Architecture](Architecture)
@@ -26,3 +26,4 @@
 
 - [Contribution Guide](Contributing)
 - [CLI](CLI-Development)
+- [Deploying/Destroying From Source](Deploying-From-Source)
