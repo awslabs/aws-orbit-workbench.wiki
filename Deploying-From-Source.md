@@ -44,10 +44,10 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    _The username/password here are for Dockerhub to avoid throttles_
    ```
    cd conf/
-   orbit deploy -f ./dev-env-with-plugins.yaml --env-stacks -u [username] -p [password]
+   orbit deploy -f ./dev-env-with-plugins.yaml --env-stacks -u [username] -p [password] --debug
    ```
 
 6. Deploy the Team Stacks
    ```
-   orbit deploy -f dev-env-with-plugins.yaml
+   orbit deploy -f dev-env-with-plugins.yaml -u [username] -p [password] --debug
    ```
