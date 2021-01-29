@@ -12,7 +12,7 @@
 
 ## Usage
 
-- [Deploy Custom Docker Imager](Deploy-Custom-Docker-Imager)
+- [Deploy Custom Docker Images](Deploy-Custom-Docker-Images)
  
 ## Plugins
 
