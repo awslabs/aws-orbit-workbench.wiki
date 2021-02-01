@@ -50,21 +50,31 @@
 
 * `./validate.sh`
 
-### Initiating a Orbit Workbench environment with DEMO and DEV enabled
+### Generating template manifests
 
-> The `demo` flag will ensure that a mocked environment will also be deployed.
->
-> The `dev` flag will ensure that all artifacts will be built from source (W/o DockerHub and PyPi).
+For deploy operations, the operator needs to provide a manifest. 
+The following command generates sample manifests to allow quick initiation. 
 
-* `orbit init --demo --dev`
+* `orbit init`
 
-### Deploying
+### Deploying Orbit Foundation
 
-* `orbit deploy -f my-env.yaml`
+Orbit CLI can deploy required resources such as VPC, Cognito User Pool, File systems, etc.  
+Users can decide to deplot using existing resources, or use orbit to deploy these resources as follows:
 
-### Destroying
+* `orbit deploy foundation --debug -f dev-env-foundation.yaml -u <dockerhub user> -p '****' `
 
-* `orbit destroy -f my-env.yaml`
+### Destroying Orbit Foundation
+
+* `orbit destroy foundation --name <foundation-name>`
+
+### Deploying Orbit Environment
+
+* `orbit deploy env -f my-env.yaml -u <dockerhub user> -p '****' `
+
+### Destroying Orbit Environment
+
+* `orbit destroy env --env <env-name>`
 
 ## 4 - Assuming Admin Role to Access EKS
 

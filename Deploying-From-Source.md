@@ -39,17 +39,19 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    scripts/prep_build_from_source.sh
    ```
 
-5. Deploy the Orbit Environment Stacks
+5. Deploy the Orbit Foundation Stacks
+   _The username/password here are for Dockerhub to avoid throttles_
+   ```
+   cd conf/
+   orbit deploy foundation -f ./dev-env-foundation.yaml -u [username] -p [password] --debug
+   ```
+
+6. Deploy the Orbit Environment Teams Stacks
 
    _The username/password here are for Dockerhub to avoid throttles_
    ```
    cd conf/
-   orbit deploy -f ./dev-env-with-plugins.yaml --env-stacks -u [username] -p [password] --debug
-   ```
-
-6. Deploy the Team Stacks
-   ```
-   orbit deploy -f dev-env-with-plugins.yaml -u [username] -p [password] --debug
+   orbit deploy env -f ./dev-env-with-plugins.yaml -u [username] -p [password] --debug
    ```
 
 7. To list the Orbit environments
