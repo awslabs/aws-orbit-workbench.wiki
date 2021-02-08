@@ -1,5 +1,24 @@
 WIP 
----
+
+***
+Orbit Commands 
+
+`orbit build `
+
+`orbit list `
+
+`orbit delete `
+
+`orbit run`
+
+
+***
+
+
+
+
+***
+
 Docker Image build command
 
 export ENV_NAME=dev-env
