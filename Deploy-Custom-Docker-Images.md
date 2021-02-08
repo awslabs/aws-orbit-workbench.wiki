@@ -35,8 +35,8 @@ Commands:
   profile  Build and Deploy a new Docker image into ECR.
 
 
-***
-# orbit build image --help
+
+## orbit build image --help
 
 Usage: orbit build image [OPTIONS]
 
@@ -59,7 +59,7 @@ Example
 
 --
 
-# orbit build profile --help
+## orbit build profile --help
 
 Usage: orbit build profile [OPTIONS] PROFILE
 
@@ -97,9 +97,53 @@ Options:
   --help  Show this message and exit.
 
 Commands:
+
   env      List all Docker images available into the target environment.
+
   image    List all Docker images available into the target environment.
+
   profile  Build and Deploy a new Docker image into ECR.
+
+
+## orbit list env --help 
+Usage: orbit list env [OPTIONS]
+
+  List all Docker images available into the target environment.
+
+Options:
+  --debug / --no-debug  Enable detailed logging.  [default: False]
+  --help                Show this message and exit.
+
+## orbit list image --help
+
+Usage: orbit list image [OPTIONS]
+
+  List all Docker images available into the target environment.
+
+Options:
+  -e, --env TEXT        Orbit Environment.  [required]
+  -r, --region TEXT     AWS Region name (e.g. us-east-1). If None, it will be
+                        infered.
+
+  --debug / --no-debug  Enable detailed logging.  [default: False]
+  --help                Show this message and exit.
+
+Example 
+`orbit list image -env dev_env `
+
+## orbit list profile --help
+
+Usage: orbit list profile [OPTIONS]
+
+  Build and Deploy a new Docker image into ECR.
+
+Options:
+  -e, --env TEXT        Orbit Environment.  [required]
+  -t, --team TEXT       Orbit Team.  [required]
+  --debug / --no-debug  Enable detailed logging.  [default: False]
+  --help                Show this message and exit.
+
+***
 
 
 # orbit delete --help
@@ -112,9 +156,38 @@ Options:
   --help  Show this message and exit.
 
 Commands:
+
   image    Destroy a Docker image from ECR.
+
   profile  Build and Deploy a new Docker image into ECR.
 
+## orbit delete image --help
+
+Usage: orbit delete image [OPTIONS]
+
+  Destroy a Docker image from ECR.
+
+Options:
+  -e, --env TEXT        Orbit Environment.  [required]
+  -n, --name TEXT       Image name.  [required]
+  --debug / --no-debug  Enable detailed logging.  [default: False]
+  --help                Show this message and exit.
+
+
+## orbit delete profile --help
+
+Usage: orbit delete profile [OPTIONS]
+
+  Build and Deploy a new Docker image into ECR.
+
+Options:
+  -e, --env TEXT        Orbit Environment.  [required]
+  -t, --team TEXT       Orbit Team.  [required]
+  -p, --profile TEXT    Profile name to delete  [required]
+  --debug / --no-debug  Enable detailed logging.  [default: False]
+  --help                Show this message and exit.
+
+***
 
 # orbit run --help
 
@@ -126,8 +199,73 @@ Options:
   --help  Show this message and exit.
 
 Commands:
+
   notebook  Run notebook in a container
+
   python    Run python script in a container
+
+## orbit run notebook --help 
+Usage: orbit run notebook [OPTIONS] INPUT
+
+  Run notebook in a container
+
+Options:
+  -e, --env TEXT                Orbit Environment to execute container in.
+                                [required]
+
+  -t, --team TEXT               Orbit Team Space to execute container in.
+                                [required]
+
+  -u, --user TEXT               Jupyter user to execute container as.
+                                [default: jovyan]
+
+  --wait / --no-wait            Wait for execution to complete.  [default:
+                                False]
+
+  --delay INTEGER               If --wait, this is the number of seconds to
+                                sleep between container state checks.
+
+  --max-attempts INTEGER        If --wait, this is the number of times to
+                                check container state before failing.
+
+  --tail-logs / --no-tail-logs  If --wait, print a tail of container logs
+                                after execution completes.  [default: False]
+
+  --debug / --no-debug          Enable detailed logging.  [default: False]
+  --help                        Show this message and exit.
+
+
+## orbit run python --help
+
+Usage: orbit run python [OPTIONS] INPUT
+
+  Run python script in a container
+
+Options:
+  -e, --env TEXT                Orbit Environment to execute container in.
+                                [required]
+
+  -t, --team TEXT               Orbit Team Space to execute container in.
+                                [required]
+
+  -u, --user TEXT               Jupyter user to execute container as.
+                                [default: jovyan]
+
+  --wait / --no-wait            Wait for execution to complete.  [default:
+                                False]
+
+  --delay INTEGER               If --wait, this is the number of seconds to
+                                sleep between container state checks.
+
+  --max-attempts INTEGER        If --wait, this is the number of times to
+                                check container state before failing.
+
+  --tail-logs / --no-tail-logs  If --wait, print a tail of container logs
+                                after execution completes.  [default: False]
+
+  --debug / --no-debug          Enable detailed logging.  [default: False]
+  --help                        Show this message and exit.
+
 
 ***
 
