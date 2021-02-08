@@ -3,36 +3,77 @@ WIP
 ***
 Orbit Commands 
 
-`orbit build `
+# orbit init --help
 
-`orbit list `
+Usage: orbit init [OPTIONS]
 
-`orbit delete `
+  Creates an Orbit Workbench manifest model file (yaml) where all your deployment settings will rest.
 
-`orbit run`
+Options:
+  -n, --name TEXT                 The name of the Orbit Workbench enviroment.
+                                  MUST be unique per AWS account.  [default:
+                                  my-env]
+
+  -r, --region TEXT               AWS Region name (e.g. us-east-1). If None,
+                                  it will be infered.
+
+  --foundation / --no-foundation  Create Orbit foundation default manifest.
+                                  [default: True]
+
+  --debug / --no-debug            Enable detailed logging.  [default: False]
+  --help                          Show this message and exit.
+
+
+# orbit build --help
+
+Usage: orbit build [OPTIONS] COMMAND [ARGS]...
+
+  Build images,profiles,etc in your Orbit Workbench.
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  image    Build and Deploy a new Docker image into ECR.
+  profile  Build and Deploy a new Docker image into ECR.
 
 
 ***
+# orbit build image --help
 
+Usage: orbit build image [OPTIONS]
 
+  Build and Deploy a new Docker image into ECR.
 
+Options:
+  -e, --env TEXT        Orbit Environment.  [required]
+  -d, --dir TEXT        Dockerfile directory.  [required]
+  -n, --name TEXT       Image name.  [required]
+  -s, --script TEXT     Build script to run before the image build.
+  -r, --region TEXT     AWS Region name (e.g. us-east-1). If None, it will be
+                        infered.
 
-***
+  --debug / --no-debug  Enable detailed logging.  [default: False]
+  --help                Show this message and exit.
 
-Docker Image build command
+Example
 
-export ENV_NAME=dev-env
-export CUSTOM_IMAGE_NAME=custom_image1
-export DOCKER_FILE_PATH=../images/my-custom-docker-image/
-export TEAM_NAME=lake-user
-
-`orbit build image --debug -e $ENV_NAME -d $DOCKER_FILE_PATH -n $CUSTOM_IMAGE_NAME`
+`orbit build image --debug -e dev-env -d ../images/my-custom-docker-image/ -n custom_image1`
 
 --
-Build Orbit profile for using Docker Image
 
+#orbit build profile --help
+Usage: orbit build profile [OPTIONS] PROFILE
 
-`orbit build profile --debug --env $ENV_NAME --team $TEAM_NAME -`
+  Build and Deploy a new Docker image into ECR.
+
+Options:
+  -e, --env TEXT        Orbit Environment.  [required]
+  -t, --team TEXT       Orbit Team.  [required]
+  --debug / --no-debug  Enable detailed logging.  [default: False]
+  --help                Show this message and exit.
+
+`orbit build profile --debug --env dev-env --team lake-user -`
 `{`
         `"display_name": "Custom Image",`
         `"slug": "nano",`
@@ -45,3 +86,50 @@ Build Orbit profile for using Docker Image
             `"mem_limit": "1G"`
         `}`
 `}`
+
+***
+
+# orbit list --help
+
+Usage: orbit list [OPTIONS] COMMAND [ARGS]...
+
+  List images,profiles,etc in your Orbit Workbench.
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  env      List all Docker images available into the target environment.
+  image    List all Docker images available into the target environment.
+  profile  Build and Deploy a new Docker image into ECR.
+
+
+!orbit delete --help
+
+Usage: orbit delete [OPTIONS] COMMAND [ARGS]...
+
+  Delete images,profiles,etc in your Orbit Workbench.
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  image    Destroy a Docker image from ECR.
+  profile  Build and Deploy a new Docker image into ECR.
+
+
+!orbit run --help
+
+Usage: orbit run [OPTIONS] COMMAND [ARGS]...
+
+  Execute containers in the Orbit environment
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  notebook  Run notebook in a container
+  python    Run python script in a container
+
+***
+
