@@ -5,23 +5,23 @@ Orbit Commands
 
 # orbit init --help
 
-Usage: orbit init [OPTIONS]
+`Usage: orbit init [OPTIONS]`
 
-  Creates an Orbit Workbench manifest model file (yaml) where all your deployment settings will rest.
+  `Creates an Orbit Workbench manifest model file (yaml) where all your deployment settings will rest.`
 
-Options:
-  -n, --name TEXT                 The name of the Orbit Workbench enviroment.
-                                  MUST be unique per AWS account.  [default:
-                                  my-env]
+`Options:`
+  `-n, --name TEXT                 The name of the Orbit Workbench enviroment.`
+                                  `MUST be unique per AWS account.  [default:`
+                                  `my-env]`
 
-  -r, --region TEXT               AWS Region name (e.g. us-east-1). If None,
-                                  it will be infered.
+  `-r, --region TEXT               AWS Region name (e.g. us-east-1). If None,`
+                                  `it will be infered.`
 
-  --foundation / --no-foundation  Create Orbit foundation default manifest.
-                                  [default: True]
+  `--foundation / --no-foundation  Create Orbit foundation default manifest.`
+                                  `[default: True]`
 
-  --debug / --no-debug            Enable detailed logging.  [default: False]
-  --help                          Show this message and exit.
+  `--debug / --no-debug            Enable detailed logging.  [default: False]`
+  `--help                          Show this message and exit.`
 
 
 # orbit build --help
