@@ -5,23 +5,20 @@ Orbit Commands
 
 # orbit init --help
 
-`Usage: orbit init [OPTIONS]`
+Usage: orbit init [OPTIONS]
 
-  `Creates an Orbit Workbench manifest model file (yaml) where all your deployment settings will rest.`
+  Creates an Orbit Workbench manifest model file (yaml) where all your deployment settings will rest.
 
-`Options:`
-  `-n, --name TEXT                 The name of the Orbit Workbench enviroment.`
-                                  `MUST be unique per AWS account.  [default:`
-                                  `my-env]`
+Options:
 
-  `-r, --region TEXT               AWS Region name (e.g. us-east-1). If None,`
-                                  `it will be infered.`
+  -n, --name TEXT                 The name of the Orbit Workbench environment. MUST be unique per AWS account.  [default: my-env]
 
-  `--foundation / --no-foundation  Create Orbit foundation default manifest.`
-                                  `[default: True]`
+  -r, --region TEXT               AWS Region name (e.g. us-east-1). If None, it will be inferred.
 
-  `--debug / --no-debug            Enable detailed logging.  [default: False]`
-  `--help                          Show this message and exit.`
+  --foundation / --no-foundation  Create Orbit foundation default manifest. [default: True]
+
+  --debug / --no-debug            Enable detailed logging.  [default: False]
+  --help                          Show this message and exit.
 
 
 # orbit build --help
@@ -62,7 +59,8 @@ Example
 
 --
 
-#orbit build profile --help
+# orbit build profile --help
+
 Usage: orbit build profile [OPTIONS] PROFILE
 
   Build and Deploy a new Docker image into ECR.
@@ -104,7 +102,7 @@ Commands:
   profile  Build and Deploy a new Docker image into ECR.
 
 
-!orbit delete --help
+# orbit delete --help
 
 Usage: orbit delete [OPTIONS] COMMAND [ARGS]...
 
@@ -118,7 +116,7 @@ Commands:
   profile  Build and Deploy a new Docker image into ECR.
 
 
-!orbit run --help
+# orbit run --help
 
 Usage: orbit run [OPTIONS] COMMAND [ARGS]...
 
