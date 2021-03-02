@@ -1,5 +1,4 @@
 
-<h1 id="orbit">Orbit</h1>
 <h4 id="usage">Usage</h4>
 <blockquote>
 <p><code>orbit [OPTIONS] COMMAND [ARGS]…</code></p>
