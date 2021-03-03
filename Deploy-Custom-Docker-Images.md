@@ -1,24 +1,20 @@
-
+<h1 id="orbit">Orbit</h1>
+<p>Orbit Workbench CLI - Data &amp; ML Unified Development and Production Environment</p>
 <h4 id="usage">Usage</h4>
-<blockquote>
-<p><code>orbit [OPTIONS] COMMAND [ARGS]…</code></p>
-</blockquote>
+<pre><code>orbit [OPTIONS] COMMAND [ARGS]…
+</code></pre>
 <h4 id="options">Options</h4>
-<blockquote>
-<p><code>--help  Show this message and exit.</code></p>
-</blockquote>
+<pre><code>--help  Show this message and exit.
+</code></pre>
 <h4 id="commands">Commands</h4>
-<blockquote>
-<ul>
-<li><code>build    Build images,profiles,etc in your Orbit Workbench.</code></li>
-<li><code>delete   Delete images,profiles,etc in your Orbit Workbench.</code></li>
-<li><code>deploy   Deploy foundation,env,teams in your Orbit Workbench.</code></li>
-<li><code>destroy  Destroy foundation,env,etc in your Orbit Workbench.</code></li>
-<li><code>init     Creates a Orbit Workbench manifest model file (yaml) where all…</code></li>
-<li><code>list     List images,profiles,etc in your Orbit Workbench.</code></li>
-<li><code>run      Execute containers in the Orbit environment</code></li>
-</ul>
-</blockquote>
+<pre><code>build    Build images,profiles,etc in your Orbit Workbench.
+delete   Delete images,profiles,etc in your Orbit Workbench.
+deploy   Deploy foundation,env,teams in your Orbit Workbench.
+destroy  Destroy foundation,env,etc in your Orbit Workbench.
+init     Creates a Orbit Workbench manifest model file (yaml) where all…
+list     List images,profiles,etc in your Orbit Workbench.
+run      Execute containers in the Orbit environment
+</code></pre>
 <h2 id="commands_1">Commands</h2>
 <h1 id="build">build</h1>
 <p>Build images,profiles,etc in your Orbit Workbench.</p>
@@ -58,6 +54,7 @@
   --debug / --no-debug  Enable detailed logging.  [default: False]
   --help                Show this message and exit.
 </code></pre>
+<hr />
 <h1 id="delete">delete</h1>
 <p>Delete images,profiles,etc in your Orbit Workbench.</p>
 <p><strong>Usage:</strong></p>
@@ -89,6 +86,7 @@
   --debug / --no-debug  Enable detailed logging.  [default: False]
   --help                Show this message and exit.
 </code></pre>
+<hr />
 <h1 id="deploy">deploy</h1>
 <p>Deploy foundation,env,teams in your Orbit Workbench.</p>
 <p><strong>Usage:</strong></p>
@@ -164,6 +162,7 @@
   --debug / --no-debug  Enable detailed logging.  [default: False]
   --help                Show this message and exit.
 </code></pre>
+<hr />
 <h1 id="destroy">destroy</h1>
 <p>Destroy foundation,env,etc in your Orbit Workbench.</p>
 <p><strong>Usage:</strong></p>
@@ -202,6 +201,7 @@
   --debug / --no-debug  Enable detailed logging.  [default: False]
   --help                Show this message and exit.
 </code></pre>
+<hr />
 <h1 id="init">init</h1>
 <p>Creates a Orbit Workbench manifest model file (yaml) where all your deployment settings will rest.</p>
 <p><strong>Usage:</strong></p>
@@ -221,6 +221,7 @@
   --debug / --no-debug            Enable detailed logging.  [default: False]
   --help                          Show this message and exit.
 </code></pre>
+<hr />
 <h1 id="list">list</h1>
 <p>List images,profiles,etc in your Orbit Workbench.</p>
 <p><strong>Usage:</strong></p>
@@ -264,3 +265,73 @@
   --debug / --no-debug  Enable detailed logging.  [default: False]
   --help                Show this message and exit.
 </code></pre>
+<hr />
+<h1 id="run">run</h1>
+<p>Execute containers in the Orbit environment</p>
+<p><strong>Usage:</strong></p>
+<pre><code>run [OPTIONS] COMMAND [ARGS]...
+</code></pre>
+<p><strong>Options:</strong></p>
+<pre><code>  --help  Show this message and exit.
+</code></pre>
+<h2 id="notebook">notebook</h2>
+<p>Run notebook in a container</p>
+<p><strong>Usage:</strong></p>
+<pre><code>run notebook [OPTIONS] INPUT
+</code></pre>
+<p><strong>Options:</strong></p>
+<pre><code>  -e, --env TEXT                Orbit Environment to execute container in.
+                                [required]
+
+  -t, --team TEXT               Orbit Team Space to execute container in.
+                                [required]
+
+  -u, --user TEXT               Jupyter user to execute container as.
+                                [default: jovyan]
+
+  --wait / --no-wait            Wait for execution to complete.  [default:
+                                False]
+
+  --delay INTEGER               If --wait, this is the number of seconds to
+                                sleep between container state checks.
+
+  --max-attempts INTEGER        If --wait, this is the number of times to
+                                check container state before failing.
+
+  --tail-logs / --no-tail-logs  If --wait, print a tail of container logs
+                                after execution completes.  [default: False]
+
+  --debug / --no-debug          Enable detailed logging.  [default: False]
+  --help                        Show this message and exit.
+</code></pre>
+<h2 id="python">python</h2>
+<p>Run python script in a container</p>
+<p><strong>Usage:</strong></p>
+<pre><code>run python [OPTIONS] INPUT
+</code></pre>
+<p><strong>Options:</strong></p>
+<pre><code>  -e, --env TEXT                Orbit Environment to execute container in.
+                                [required]
+
+  -t, --team TEXT               Orbit Team Space to execute container in.
+                                [required]
+
+  -u, --user TEXT               Jupyter user to execute container as.
+                                [default: jovyan]
+
+  --wait / --no-wait            Wait for execution to complete.  [default:
+                                False]
+
+  --delay INTEGER               If --wait, this is the number of seconds to
+                                sleep between container state checks.
+
+  --max-attempts INTEGER        If --wait, this is the number of times to
+                                check container state before failing.
+
+  --tail-logs / --no-tail-logs  If --wait, print a tail of container logs
+                                after execution completes.  [default: False]
+
+  --debug / --no-debug          Enable detailed logging.  [default: False]
+  --help                        Show this message and exit.
+</code></pre>
+        
