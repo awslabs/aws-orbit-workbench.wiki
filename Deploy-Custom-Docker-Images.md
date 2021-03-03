@@ -1,5 +1,4 @@
-<h1 id="orbit">Orbit</h1>
-<p>Orbit Workbench CLI - Data &amp; ML Unified Development and Production Environment</p>
+
 <h4 id="usage">Usage</h4>
 <pre><code>orbit [OPTIONS] COMMAND [ARGS]…
 </code></pre>
