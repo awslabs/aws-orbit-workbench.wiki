@@ -14,6 +14,10 @@
 #    limitations under the License.
 -->
 
+## Useful Links
+
+* [Okta Developer Site](https://developer.okta.com/)
+
 ## 1 - Preparing Cognito User Pool
 
 * Open the Cognito User Pool console: `https://console.aws.amazon.com/cognito/users/`
