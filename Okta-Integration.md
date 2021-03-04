@@ -17,6 +17,7 @@
 ## Useful Links
 
 * [Okta Developer Site](https://developer.okta.com/)
+* [https://aws.amazon.com/premiumsupport/knowledge-center/cognito-okta-saml-identity-provider/](https://aws.amazon.com/premiumsupport/knowledge-center/cognito-okta-saml-identity-provider/)
 
 ## 1 - Preparing Cognito User Pool
 
@@ -159,9 +160,3 @@ external-idp-label: OKTA
 `datamaket deploy -f YOUR_FILE.yaml`
 
 ![Landing Page](https://github.com/awslabs/aws-orbit-workbench/blob/main/docs/_static/okta/landing-page.png?raw=true "Landing Page")
-
----
-
-## Extra Resources
-
-* [https://aws.amazon.com/premiumsupport/knowledge-center/cognito-okta-saml-identity-provider/](https://aws.amazon.com/premiumsupport/knowledge-center/cognito-okta-saml-identity-provider/)
