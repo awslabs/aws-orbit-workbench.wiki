@@ -5,6 +5,9 @@
 ![Static Checking](https://github.com/awslabs/aws-eks-data-maker/workflows/Static%20Checking/badge.svg?branch=main)
 
 
+<a href="url"><img src="https://github.com/awslabs/aws-orbit-workbench/blob/main/images/landing-page/src/images/orbit1.jpg?raw=true" align="middle" height="80%" width="80%" ></a>
+
+
 Orbit Workbench is an open framework for building team-based secured data environment. Orbit workbench is built on Kubernetes using Amazon Managed Kubernetes Service (EKS), and provides both a command line tool for rapid deployment as well as Python SDK, Jupyter Plugins and more to accelerate data analysis and ML using AWS analytic services such as Amazon Redshift, Amazon Athena, Amazon EMR, Amazon SageMaker and more. 
 
 Orbit Workbench deploys secured team spaces that are mapped to Kubernetes namespaces and span into AWS cloud resources.  Each team is a secured zone where only members of the team can access allowed data and share data and code freely within the team.  Orbit automatically creates file storage for each team using Amazon EFS,  security group and IAM role for each team , as well as their own JupyterHub and Jupyter Server.  Orbit workbench users are also capable of launching python code or Jupyter Notebooks as Kubernetes containers or as Amazon Fargate containers. Orbit workbench provides CLI tool for users to build their own custom images and use it to deploy containers or customize their Jupyter environment.
@@ -13,5 +16,4 @@ GPU-based algorithms are easily supported by Orbit that pre-configures EKS to al
 
 If you are looking to build your own Data & ML Platform for your company, give Orbit Workbench a chance to accelerate your journey into AWS Analytic Cloud.
 
-<a href="url"><img src="https://github.com/awslabs/aws-orbit-workbench/blob/main/images/landing-page/src/images/orbit1.jpg?raw=true" align="center" height="80%" width="80%" ></a>
 
