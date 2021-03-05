@@ -14,4 +14,4 @@ GPU-based algorithms are easily supported by Orbit that pre-configures EKS to al
 If you are looking to build your own Data & ML Platform for your company, give Orbit Workbench a chance to accelerate your journey into AWS Analytic Cloud.
 
 
-![Logo](https://github.com/awslabs/aws-orbit-workbench/blob/main/images/landing-page/src/images/orbit1.jpg?raw=true "AWS Orbit Workbench")
+![Logo](https://github.com/awslabs/aws-orbit-workbench/blob/main/images/landing-page/src/images/orbit1.jpg?raw=true "AWS Orbit Workbench" =250x250)
