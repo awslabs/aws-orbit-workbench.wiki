@@ -45,6 +45,9 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    ```
 
 5. Deploy the Orbit Foundation Stacks
+   
+   **Note: if using our default dev-env-foundation.yaml, comment the entire Image block in that file so that your deployment uses our CodeBuild image**
+   
    _The username/password here are for Dockerhub to avoid throttles_
    ```
    cd conf/
