@@ -39,6 +39,11 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    scripts/prep_build_from_source.sh
    ```
 
+   **Note: Pass `--cli`, `--sdk`, or `--plugins` to update the packages of that module in CodeArtifact, or `all` for all modules**
+   ```
+   scripts/prep_build_from_source.sh --cli
+   ```
+
 5. Deploy the Orbit Foundation Stacks
    _The username/password here are for Dockerhub to avoid throttles_
    ```
