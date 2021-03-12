@@ -46,12 +46,10 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
 
 5. Deploy the Orbit Foundation Stacks
    
-   **Note: if using our default dev-env-foundation.yaml, comment the entire Image block in that file so that your deployment uses our CodeBuild image**
-   
    _The username/password here are for Dockerhub to avoid throttles_
    ```
    cd conf/
-   orbit deploy foundation -f ./dev-env-foundation.yaml -u [username] -p [password] --debug
+   orbit deploy foundation -u [username] -p [password] --debug
    ```
 
 6. Deploy the Orbit Environment Teams Stacks
