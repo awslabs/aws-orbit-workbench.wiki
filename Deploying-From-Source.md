@@ -46,9 +46,7 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    ```
 
    **Note: You can also pass `--cli`, `--sdk`, or `--plugins` to update the packages of that module in CodeArtifact, or `--all` for all modules**
-   ```
-   scripts/prep_build_from_source.sh --cli
-   ```
+   
 
 6. Deploy the Orbit Foundation Stacks
    
