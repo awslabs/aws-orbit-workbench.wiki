@@ -48,7 +48,7 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    
    _The username/password here are for Dockerhub to avoid throttles_
    ```
-   orbit deploy foundation -n dev-env --codeartifact-domain aws-orbit --codeartifact-repository python-repository --internet-accessibility -u [username] -p [password] --debug
+   orbit deploy foundation -n dev-env --codeartifact-domain aws-orbit --codeartifact-repository python-repository --no-internet-accessibility -u [username] -p [password] --debug
    ```
 
 7. Deploy the Orbit Environment Stacks
