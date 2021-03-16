@@ -32,10 +32,6 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
 
 4. Install the AWS Orbit Workbench
    ```
-   pip install -e .
-   ```
-   or, if planning to do development:
-   ```
    pip install -r requirements-dev.txt
    pip install -r requirements.txt
    ```
