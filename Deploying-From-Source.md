@@ -30,13 +30,17 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    ../scripts/init_codeartifact.sh
    ```
 
-4. Install the dependencies
+4. Install the AWS Orbit Workbench
    ```
-   pip install -r requirements.txt
+   pip install aws-orbit
+   ```
+   or, if planning to do development:
+   ```
    pip install -r requirements-dev.txt
+   pip install -r requirements.txt
    ```
 
-4. Prep the AWS Account
+5. Prep the AWS Account
    ```
    ../scripts/prep_build_from_source.sh --all
    ```
@@ -46,14 +50,14 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    scripts/prep_build_from_source.sh --cli
    ```
 
-5. Deploy the Orbit Foundation Stacks
+6. Deploy the Orbit Foundation Stacks
    
    _The username/password here are for Dockerhub to avoid throttles_
    ```
    orbit deploy foundation -n dev-env --codeartifact-domain aws-orbit --codeartifact-repository python-repository --internet-accessibility -u [username] -p [password] --debug
    ```
 
-6. Deploy the Orbit Environment Stacks
+7. Deploy the Orbit Environment Stacks
 
    _The username/password here are for Dockerhub to avoid throttles_
    ```
@@ -61,14 +65,14 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    orbit deploy env -f ./dev-env-with-plugins.yaml -u [username] -p [password] --debug
    ```
 
-7. Deploy the Orbit Team Stacks
+8. Deploy the Orbit Team Stacks
 
    ```
    cd ../samples/manifests/plugins
    orbit deploy teams -f ./dev-env-with-plugins.yaml --debug
    ```
 
-7. To list the Orbit environments
+9. To list the Orbit environments
    ```
    orbit list env
    ```
