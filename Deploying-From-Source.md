@@ -25,7 +25,12 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    source .venv/bin/activate
    ```
 
-3. Install the dependencies
+3. Prep the Development CodeArtifact Repo
+   ```
+   ../scripts/init_codeartifact.sh
+   ```
+
+4. Install the dependencies
    ```
    pip install -r requirements.txt
    pip install -r requirements-dev.txt
@@ -33,12 +38,10 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
 
 4. Prep the AWS Account
    ```
-   cd ../
-   scripts/init_codeartifact.sh
-   scripts/prep_build_from_source.sh
+   ../scripts/prep_build_from_source.sh --all
    ```
 
-   **Note: Pass `--cli`, `--sdk`, or `--plugins` to update the packages of that module in CodeArtifact, or `all` for all modules**
+   **Note: You can also pass `--cli`, `--sdk`, or `--plugins` to update the packages of that module in CodeArtifact, or `all` for all modules**
    ```
    scripts/prep_build_from_source.sh --cli
    ```
@@ -47,15 +50,22 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    
    _The username/password here are for Dockerhub to avoid throttles_
    ```
-   orbit deploy foundation -u [username] -p [password] --debug
+   orbit deploy foundation -n dev-env --codeartifact-domain aws-orbit --codeartifact-repository python-repository --internet-accessibility -u [username] -p [password] --debug
    ```
 
-6. Deploy the Orbit Environment Teams Stacks
+6. Deploy the Orbit Environment Stacks
 
    _The username/password here are for Dockerhub to avoid throttles_
    ```
-   cd samples/manifests/plugins
+   cd ../samples/manifests/plugins
    orbit deploy env -f ./dev-env-with-plugins.yaml -u [username] -p [password] --debug
+   ```
+
+7. Deploy the Orbit Team Stacks
+
+   ```
+   cd ../samples/manifests/plugins
+   orbit deploy teams -f ./dev-env-with-plugins.yaml --debug
    ```
 
 7. To list the Orbit environments
