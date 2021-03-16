@@ -35,7 +35,6 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    ```
    cd ../
    scripts/init_codeartifact.sh
-   scripts/init_sample_manifests.sh
    scripts/prep_build_from_source.sh
    ```
 
@@ -48,7 +47,6 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
    
    _The username/password here are for Dockerhub to avoid throttles_
    ```
-   cd conf/
    orbit deploy foundation -u [username] -p [password] --debug
    ```
 
@@ -56,7 +54,7 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
 
    _The username/password here are for Dockerhub to avoid throttles_
    ```
-   cd conf/
+   cd samples/manifests/plugins
    orbit deploy env -f ./dev-env-with-plugins.yaml -u [username] -p [password] --debug
    ```
 
