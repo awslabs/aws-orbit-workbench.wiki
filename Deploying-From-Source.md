@@ -62,7 +62,6 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
 8. Deploy the Orbit Team Stacks
 
    ```
-   cd ../samples/manifests/plugins
    orbit deploy teams -f ./dev-env-with-plugins.yaml --debug
    ```
 
