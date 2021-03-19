@@ -1,1 +1,1 @@
-> Open Source Solution for data engineers, scientists and analysts powered by AWS Analytics and Machine Learning Services
+> Open Source Solution for data engineers, scientists and analysts powered by AWS Services that integrates with Analytics and Machine Learning Services
