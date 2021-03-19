@@ -1,1 +1,1 @@
-> _One-stop-shop solution for data engineers, scientists and analysts powered by AWS_
+> Open Source Solution for data engineers, scientists and analysts powered by AWS Analytics and Machine Learning Services
