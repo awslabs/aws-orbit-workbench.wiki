@@ -18,3 +18,8 @@ If you are looking to build your own Data & ML Platform for your company on AWS,
 
 
 Contributors are welcome!
+
+
+## License
+
+This project is licensed under the Apache-2.0 License.
