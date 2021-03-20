@@ -1,7 +1,7 @@
 ### Deploying foundation (optional)
 
 Deploying foundation is required only if your AWS account does not have the prerequisites required
-for creating the Orbit environment as listed below. Our foundation deployment can deploy these resources
+for creating the Orbit environment as listed below. Our foundation deployment can deploy required resources
 such as VPC, S3 Bucket and more to allow quick experimentation with Orbit.  However, it is not recommended 
 for production accounts, where more restrictive and controlls should be deployed per AWS best practices.
 
