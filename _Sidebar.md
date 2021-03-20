@@ -9,7 +9,7 @@
 ## For Admins
 - [Deployment Guide](Deployment-Guide)
 - [Orbit Manifest Guide](manifest)  
-- [CLI Guide](CLI%20Commands.md)
+- [CLI Guide](CLI%20Commands)
 - [Administrative Teams](Admin-team) 
 
 ## For Users
@@ -25,7 +25,7 @@
   - [Amazon Redshift](Amazon-Redshift-Plugin)
   - [Team Creation Pod Launcher](team-pod-launcher)
   - [Amazon Code Commit](code-commit-plugin)
-- [Plugins Development Guide](plugins-guide.md)
+- [Plugins Development Guide](plugins-guide)
 
 
 ## Integrations
