@@ -14,8 +14,6 @@
 
 ## For Users
 - [Your Team Guide](team-guide)
-  - The Jupyter experience (demo-jupyter)
-  - Sample Notebooks (tbd link to sample notebooks code)
 - [Performing data analysis in your notebook](data-analysis)
 - [Running and Scheduling tasks as containers](controller)
 - [Connecting to Redshift](redshift)
