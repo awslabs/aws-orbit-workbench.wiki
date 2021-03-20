@@ -1,6 +1,8 @@
 ## Manifest Guide
 
-Orbit Manifest allow administrators to quickly deploy Orbit enviornments and integrate them 
+### Structure
+
+Orbit Manifest allow administrators to quickly deploy Orbit environments and integrate them 
 with existing AWS account resources.
 
 The following manifest example explain the basic structure of a manifest:
@@ -94,3 +96,34 @@ Teams:
           restartPolicy: Never
 
 ```
+
+### YAML Syntax Enhancements 
+
+#### System environment variables support
+
+You can parameterize your manifests using system environment variables as follow:
+
+```
+name:  "!ENV {ORBIT_ENV_NAME::dev-env}"
+```
+
+If the ORBIT_ENV_NAME is defined as env variable in your shell,  then the value of this variable is used for the property 'name', otherwise a default value of 'dev-env' is used.
+
+#### AWS System Manager Parameter support
+
+You can parameterize your manifests using AWS SSM parameters as follow:
+
+```
+ScratchBucketArn:  "!SSM ${/orbit-foundation/dev-env/resources::ScratchBucketArn}"
+```
+
+The value of the '' would be defined by fetching the value of the SSM parameter named '/orbit-foundation/dev-env/resources' and then retrieving the value of the JSON path 'ScratchBucketArn'.  For example, if your SSM parameter contains this structure:
+```json
+{
+  ScratchBucketArn: "arn://xxxxx"
+}
+```
+The value of ScratchBucketArn will be "arn://xxxxx"
+
+
+
