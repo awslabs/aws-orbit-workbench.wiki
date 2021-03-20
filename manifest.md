@@ -123,7 +123,17 @@ The value of the '' would be defined by fetching the value of the SSM parameter 
   ScratchBucketArn: "arn://xxxxx"
 }
 ```
-The value of ScratchBucketArn will be "arn://xxxxx"
+The value of 'ScratchBucketArn' will be "arn://xxxxx"
 
+
+#### Breaking the manifest into multiple files
+
+When your manifest grows over time, or when you want to reuse similar structure for different teams, you can use other files. For example, using the following instruction, we can use a set of plugins that are defined in a common plugin.yaml file:
+
+```yaml
+    Plugins: !include lake-creator-plugins.yaml
+```
+
+You can include other 'yaml' or 'json' files.
 
 
