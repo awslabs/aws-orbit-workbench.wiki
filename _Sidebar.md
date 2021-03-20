@@ -7,7 +7,7 @@
 
 
 ## For Admins
-- [Deployment Guide](Deployment%20Guide.md)
+- [Deployment Guide](Deployment-Guide)
 - [Orbit Manifest Guide](manifest.md)  
 - [CLI Guide](CLI%20Commands.md)
 - [Administrative Teams](Admin-team) 
