@@ -21,7 +21,7 @@
 
 
 ## Plugins
-- Built-in Plugin directory 
+- [Built-in Plugin directory](plugins) 
   - [Amazon Redshift](Amazon-Redshift-Plugin)
   - [Team Creation Pod Launcher](team-pod-launcher)
   - [Amazon Code Commit](code-commit-plugin)
