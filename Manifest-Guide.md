@@ -1,5 +1,3 @@
-## Manifest Guide
-
 ### Structure
 
 Orbit Manifest allow administrators to quickly deploy Orbit environments and integrate them 
