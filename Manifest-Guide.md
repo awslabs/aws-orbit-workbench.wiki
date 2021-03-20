@@ -118,7 +118,7 @@ ScratchBucketArn:  "!SSM ${/orbit-foundation/dev-env/resources::ScratchBucketArn
 The value of the '' would be defined by fetching the value of the SSM parameter named '/orbit-foundation/dev-env/resources' and then retrieving the value of the JSON path 'ScratchBucketArn'.  For example, if your SSM parameter contains this structure:
 ```json
 {
-  ScratchBucketArn: "arn://xxxxx"
+  "ScratchBucketArn": "arn://xxxxx"
 }
 ```
 The value of 'ScratchBucketArn' will be "arn://xxxxx"
