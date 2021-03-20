@@ -1,7 +1,3 @@
-## Deployment Guide
-
-
-
 ### Deploying foundation (optional)
 
 Deploying foundation is required only if your AWS account does not have the prerequisites required
