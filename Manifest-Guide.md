@@ -97,7 +97,7 @@ Teams:
 
 ### YAML Syntax Enhancements 
 
-#### System environment variables support
+#### 1. System environment variables support
 
 You can parameterize your manifests using system environment variables as follow:
 
@@ -107,7 +107,7 @@ name:  "!ENV {ORBIT_ENV_NAME::dev-env}"
 
 If the ORBIT_ENV_NAME is defined as env variable in your shell,  then the value of this variable is used for the property 'name', otherwise a default value of 'dev-env' is used.
 
-#### AWS System Manager Parameter support
+#### 2. AWS System Manager Parameter support
 
 You can parameterize your manifests using AWS SSM parameters as follow:
 
@@ -124,7 +124,7 @@ The value of the '' would be defined by fetching the value of the SSM parameter 
 The value of 'ScratchBucketArn' will be "arn://xxxxx"
 
 
-#### Breaking the manifest into multiple files
+#### 3. Breaking the manifest into multiple files
 
 When your manifest grows over time, or when you want to reuse similar structure for different teams, you can use other files. For example, using the following instruction, we can use a set of plugins that are defined in a common plugin.yaml file:
 
