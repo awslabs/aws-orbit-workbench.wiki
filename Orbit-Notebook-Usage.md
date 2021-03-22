@@ -5,7 +5,7 @@ Upon deployment, AWS Orbit Workbench provides a universal Landing Page and Team 
 
 The Team deidcated resources utilize IAM Roles, Security Groups, and KMS Keys to ensure that Team members are restricted to data intended for use by their Team. During deployment of AWS Orbit Workbench Administrators have the option of attaching additional IAM Managed Policies to the Team Role to enable broader access to data and services. 
 
-![Usage workflow image](diagrams/orbit_notebook_usage.png)
+![Usage workflow image](orbit_notebook_usage.png)
 
 ## Team Member Usage
 1. Team members authenticate with their SSO provider. Integration with the Landing Page uses SAML tokens.
