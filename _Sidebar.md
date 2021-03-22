@@ -4,6 +4,7 @@
 
 - [Home](Home)
 - [Architecture](Architecture)
+- [Usage Architcture](Orbit-Notebook-Usage)
 
 
 ## For Admins
