@@ -1,5 +1,3 @@
-# AWS Orbit Workbench Usage
-
 ## Intro
 Upon deployment, AWS Orbit Workbench provides a universal Landing Page and Team dedicated Jupyter Hub and Juputer Notebook instances. The Team dedicated instances enable Team members to interact with other Team dedicated resources (e.g. Redshift, EMR) and provide custom integrations with other AWS services.
 
