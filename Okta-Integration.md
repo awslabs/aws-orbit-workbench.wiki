@@ -23,13 +23,13 @@
 
 * Open the Cognito User Pool console: `https://console.aws.amazon.com/cognito/users/`
 * Select your User Pool (`orbit-{YOUR_ENV_NAME}`)
-* In the left pane click in `General settings` > `Attributes`
-* In the page botton click in `Add another attribute` and then save it.
+* In the left pane, click on `General settings` > `Attributes`
+* In the page botton click on `Add custom attribute` and then save it.
 
 ![Custom Teams Attribute](https://github.com/awslabs/aws-orbit-workbench/blob/main/docs/_static/okta/create-teams-attribute.png?raw=true "Custom Teams Attribute")
 
-* In the left pane click in `App integration` > `Domain name`
-* Add any valid custom domain name
+* In the left pane, click on `App integration` > `Domain name`
+* Add any valid domain name
 
 ![Domain Name](https://github.com/awslabs/aws-orbit-workbench/blob/main/docs/_static/okta/domain-name.png?raw=true "Domain Name")
 
@@ -42,12 +42,12 @@
 
 ## 3 - Configuring the Okta application
 
-* Open the Okta Developer Console. For more information about the console, see [The Okta Developer Console: All new, All you](https://developer.okta.com/blog/2017/09/25/all-new-developer-console) on the Okta Developer Blog.
-* In the top left corner, pause on Developer Console, and then choose Classic UI. This opens the Admin Console. For more information, see [Administrator Console](https://developer.okta.com/docs/concepts/okta-organizations/#administrator-console) on the Okta Organizations page of the Okta Developer website.
+> _For more information about the console, see [The Okta Developer Console: All new, All you](https://developer.okta.com/blog/2017/09/25/all-new-developer-console) on the Okta Developer Blog._
+<!---* In the top left corner, pause on Developer Console, and then choose Classic UI. This opens the Admin Console. For more information, see [Administrator Console](https://developer.okta.com/docs/concepts/okta-organizations/#administrator-console) on the Okta Organizations page of the Okta Developer website.--->
 
-> _Important: You must be in the Admin Console (Classic UI) to create a SAML app._
+<!---> _Important: You must be in the Admin Console (Classic UI) to create a SAML app._--->
 
-* Choose Applications, and then choose Add Application.
+* On the left-side menu, click on Applications > Application. Then choose Add Application.
 * On the Add Application page, choose Create New App.
 * In the Create a New Application Integration dialog, confirm that Platform is set to Web.
 * For Sign on method, choose SAML 2.0.
@@ -131,6 +131,7 @@
 
 > _For more information, see [Specifying identity provider attribute mappings for your user pool](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-specifying-attribute-mapping.html)._
 
+* Save Changes
 ## 8 - Configuring Cognito User Pool - Client Settings
 
 * In the left navigation pane, under **App integration**, choose **App client settings**.
@@ -157,6 +158,8 @@ external-idp-label: OKTA
 
 * Deploy:
 
-`datamaket deploy -f YOUR_FILE.yaml`
+`orbit deploy env -f YOUR_FILE.yaml`
 
-![Landing Page](https://github.com/awslabs/aws-orbit-workbench/blob/main/docs/_static/okta/landing-page.png?raw=true "Landing Page")
+You should see a 'Sign in with Okta' button on the landing page
+
+<!---![Landing Page](https://github.com/awslabs/aws-orbit-workbench/blob/main/docs/_static/okta/landing-page.png?raw=true "Landing Page")--->
