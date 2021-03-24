@@ -7,8 +7,8 @@ for production accounts, where more AWS Well-Architected controls should be depl
 
 #### Prerequisites 
 
-1. Orbit CLI tool is installed
-`pip install orbit`
+1. Orbit CLI tool is installed   
+`$ pip install orbit`
 2. Access to an AWS account with a role that has at least these permissions
 > Note: Write a CFN/CDK to build out toolkit level resource's permissions
 
