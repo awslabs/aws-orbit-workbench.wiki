@@ -18,18 +18,18 @@ for production accounts, where more AWS Well-Architected controls should be depl
    source .venv/bin/activate
    ```
 
-3. Orbit CLI tool should be installed   
-```
-$ pip install aws-orbit
-```   
+3. Orbit CLI tool should be installed  
+   ```
+   $ pip install aws-orbit
+   ```   
 
 4. Access to an AWS account with an IAM role that has at least the permissions to deploy the foundation and cdk tool kit resources.
 > Note: Use the CFN template checked into samples
 
 ### Deploying Foundation   
-```
-$ orbit deploy foundation -n dev-env --no-internet-accessibility --debug
-```   
+   ```
+   $ orbit deploy foundation -n dev-env --no-internet-accessibility
+   ```     
 
 ### Deploying new environment 
 #### Prerequisites   
@@ -45,10 +45,10 @@ $ orbit deploy foundation -n dev-env --no-internet-accessibility --debug
 
 After defining a deployment manifest (see [Example Manifest](example_manifest.yaml)), run the following command: 
 This command deploys your environment that includes the EKS cluster and all other shared resources required for 
-your teams to operate.   
-```
-orbit deploy env -f ~/aws-orbit-workbench/samples/manifests/plugins/dev-env-with-plugins.yaml
-```   
+your teams to operate.  
+   ```
+   $ orbit deploy env -f manifest.yaml
+   ```    
 
 It can take about 1-2 hours to deploy your environment which can vary base on your node pools definitions.
 
@@ -63,23 +63,23 @@ It can take about 1-2 hours to deploy your environment which can vary base on yo
 
 At any time, you can update your environment manifest and add new teams, or remove obsolete ones. 
 The following command will create the new teams:
-```
-orbit deploy teams -f ~/aws-orbit-workbench/samples/manifests/plugins/dev-env-with-plugins.yaml   
-```
+   ```
+   $ orbit deploy teams -f manifest.yaml
+   ```   
 
 It can take about 10-30 min to deploy your environment which can vary base on your team configurations.
 
 
 #### Destroying your team(s)   
 ```
-$ orbit destroy teams --debug -e dev-env
+$ orbit destroy teams -e dev-env
 ```
 
 #### Destroying a environment   
 ```
-$ orbit destroy env --debug -e dev-env
+$ orbit destroy env -e dev-env
 ```
 #### Destroying a foundation   
 ```
-$ orbit destroy foundation --debug --name dev-env
+$ orbit destroy foundation --name dev-env
 ```
