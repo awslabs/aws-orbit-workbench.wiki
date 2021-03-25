@@ -6,30 +6,26 @@ such as VPC, S3 Bucket, Cognito, EFS FileSystem and more to allow quick experime
 for production accounts, where more AWS Well-Architected controls should be deployed per your company needs.
 
 #### Prerequisites 
-1. Clone the GitHub repo
-   ```
-   git clone https://github.com/awslabs/aws-orbit-workbench
-   cd aws-orbit-workbench
-   ```
 
-2. Create and activate a Python virtual environment for the CLI 
+1. Create and activate a Python virtual environment for the CLI 
    ```
    python3 -m venv .venv
    source .venv/bin/activate
    ```
 
-3. Orbit CLI tool should be installed  
+2. Orbit CLI tool should be installed  
    ```
    $ pip install aws-orbit
    ```   
 
-4. Access to an AWS account with an IAM role that has at least the permissions to deploy the foundation and cdk tool kit resources.
+3. Access to an AWS account with an IAM role that has at least the permissions to deploy the foundation and cdk tool kit resources.
 > Note: Use the CFN template checked into samples
 
 ### Deploying Foundation   
    ```
    $ orbit deploy foundation -n dev-env --no-internet-accessibility
    ```     
+> Note: Feel free to use `--debug` for orbit commands during deployment.   
 
 ### Deploying new environment 
 #### Prerequisites   
@@ -39,7 +35,6 @@ for production accounts, where more AWS Well-Architected controls should be depl
 3. An EFS filesystem that will be access by all teams. Each team has dedicated isolated folder.
 4. KMS Key
 5. Cognito UserPool
-6. TBD
 
 #### Deploying the environment 
 
@@ -50,7 +45,7 @@ your teams to operate.
    $ orbit deploy env -f manifest.yaml
    ```    
 
-It can take about 1-2 hours to deploy your environment which can vary base on your node pools definitions.
+It can take about 1 hour to deploy your environment which can vary base on your node pools definitions.
 
 ### Deploying new teams
 #### Prerequisites 
@@ -58,6 +53,7 @@ It can take about 1-2 hours to deploy your environment which can vary base on yo
 1. An Existing Orbit Environment
 2. Cloudformation file defining any additional resources or policies required by your teams.
 3. List of default container profiles for each team use. (see profiles in [Example Manifest](example_manifest.yaml)))
+4. Installing the plugins from 
 
 #### Deploying teams
 
