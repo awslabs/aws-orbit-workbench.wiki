@@ -28,6 +28,7 @@
   - [Team Creation Pod Launcher](team-pod-launcher)
   - [Amazon Code Commit](code-commit-plugin)
   - [Amazon Custom CloudFormation](custom-cfn-plugin)
+  - [Hello World](hello-world-plugin)
 - [Plugins Development Guide](plugins-guide)
 
 
