@@ -6,10 +6,24 @@ such as VPC, S3 Bucket, Cognito, EFS FileSystem and more to allow quick experime
 for production accounts, where more AWS Well-Architected controls should be deployed per your company needs.
 
 #### Prerequisites 
+1. Clone the GitHub repo
+   ```
+   git clone https://github.com/awslabs/aws-orbit-workbench
+   cd aws-orbit-workbench
+   ```
 
-1. Orbit CLI tool should be installed   
-`$ pip install aws-orbit`
-2. Access to an AWS account with an IAM role that has at least the permissions to deploy the foundation and cdk tool kit resources.
+2. Create and activate a Python virtual environment for the CLI 
+   ```
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+
+3. Orbit CLI tool should be installed   
+```
+$ pip install aws-orbit
+```   
+
+4. Access to an AWS account with an IAM role that has at least the permissions to deploy the foundation and cdk tool kit resources.
 > Note: Use the CFN template checked into samples
 
 ### Deploying Foundation   
