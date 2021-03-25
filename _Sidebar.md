@@ -11,7 +11,7 @@
 - [Deployment Guide](Deployment-Guide)
 - [Orbit Manifest Guide](Manifest-Guide)  
 - [CLI Guide](CLI%20Commands)
-- [Administrative Teams](Admin-team) 
+- [Administrative Teams](Administrative-Teams) 
 
 ## For Users
 - [Your Team Guide](team-guide)
