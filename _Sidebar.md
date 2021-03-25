@@ -27,6 +27,7 @@
   - [Amazon Redshift](Amazon-Redshift-Plugin)
   - [Team Creation Pod Launcher](team-pod-launcher)
   - [Amazon Code Commit](code-commit-plugin)
+  - [Amazon Custom CloudFormation](custom-cfn-plugin)
 - [Plugins Development Guide](plugins-guide)
 
 
