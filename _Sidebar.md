@@ -16,7 +16,7 @@
 ## For Users
 - [Your Team Guide](team-guide)
 - [Performing data analysis in your notebook](data-analysis)
-- [Running and Scheduling tasks as containers](controller)
+- [Running and Scheduling tasks as containers](Running-and-Scheduling-tasks-as-containers)
 - [Building your docker images](build-image)
 - [Connecting to Redshift](redshift)
 - [Connecting EBS Volumes](ebs)
