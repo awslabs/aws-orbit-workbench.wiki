@@ -53,7 +53,7 @@ It can take about 1 hour to deploy your environment which can vary base on your 
 1. An Existing Orbit Environment
 2. Cloudformation file defining any additional resources or policies required by your teams.
 3. List of default container profiles for each team use. (see profiles in [Example Manifest](example_manifest.yaml)))
-4. Installing the plugins from 
+4. Installing the plugins under [Built in plugins](https://github.com/awslabs/aws-orbit-workbench/wiki/plugins), 
 
 #### Deploying teams
 
