@@ -27,7 +27,9 @@ $ pip install aws-orbit
 > Note: Use the CFN template checked into samples
 
 ### Deploying Foundation   
-`$ orbit deploy foundation -n dev-env --no-internet-accessibility --debug`   
+```
+$ orbit deploy foundation -n dev-env --no-internet-accessibility --debug
+```   
 
 ### Deploying new environment 
 #### Prerequisites   
@@ -44,8 +46,9 @@ $ pip install aws-orbit
 After defining a deployment manifest (see [Example Manifest](example_manifest.yaml)), run the following command: 
 This command deploys your environment that includes the EKS cluster and all other shared resources required for 
 your teams to operate.   
-
-`orbit deploy env -f ~/aws-orbit-workbench/samples/manifests/plugins/dev-env-with-plugins.yaml`
+```
+orbit deploy env -f ~/aws-orbit-workbench/samples/manifests/plugins/dev-env-with-plugins.yaml
+```   
 
 It can take about 1-2 hours to deploy your environment which can vary base on your node pools definitions.
 
@@ -60,20 +63,23 @@ It can take about 1-2 hours to deploy your environment which can vary base on yo
 
 At any time, you can update your environment manifest and add new teams, or remove obsolete ones. 
 The following command will create the new teams:
-
-`orbit deploy teams -f ~/aws-orbit-workbench/samples/manifests/plugins/dev-env-with-plugins.yaml`
+```
+orbit deploy teams -f ~/aws-orbit-workbench/samples/manifests/plugins/dev-env-with-plugins.yaml   
+```
 
 It can take about 10-30 min to deploy your environment which can vary base on your team configurations.
 
 
 #### Destroying your team(s)   
-
-`orbit destroy teams --debug -e dev-env`
+```
+$ orbit destroy teams --debug -e dev-env
+```
 
 #### Destroying a environment   
-
-`orbit destroy env --debug -e dev-env`
-
+```
+$ orbit destroy env --debug -e dev-env
+```
 #### Destroying a foundation   
-
-`orbit destroy foundation --debug --name dev-env`   
+```
+$ orbit destroy foundation --debug --name dev-env
+```
