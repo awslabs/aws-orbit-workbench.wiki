@@ -1,5 +1,3 @@
-## Administrative Teams
-
 ### Purpose
 
 - A single place for environment administrators to log-in and perform administrative actions 
