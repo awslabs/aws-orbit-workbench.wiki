@@ -8,7 +8,7 @@ for production accounts, where more AWS Well-Architected controls should be depl
 #### Prerequisites 
 
 1. Orbit CLI tool should be installed   
-`$ pip install orbit`
+`$ pip install aws-orbit`
 2. Access to an AWS account with an IAM role that has at least the permissions to deploy the foundation and cdk tool kit resources.
 > Note: Use the CFN template checked into samples
 
