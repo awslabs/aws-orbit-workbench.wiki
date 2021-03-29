@@ -2,7 +2,7 @@
 
 Deploying foundation is required only if your AWS account does not have the prerequisites required
 for creating the Orbit environment as listed below. Our foundation deployment can deploy required resources
-such as VPC, S3 Bucket, Cognito, EFS FileSystem and more to allow quick experimentation with Orbit.  However, it is not recommended 
+such as VPC, S3 Bucket, Cognito, EFS FileSystem, VPC Endpoints and more to allow quick experimentation with Orbit.  However, it is not recommended 
 for production accounts, where more AWS Well-Architected controls should be deployed per your company needs.
 
 #### Prerequisites 
@@ -35,6 +35,7 @@ for production accounts, where more AWS Well-Architected controls should be depl
 3. An EFS filesystem that will be access by all teams. Each team has dedicated isolated folder.
 4. KMS Key
 5. Cognito UserPool
+6. If you are deploying on isolated subnets (internet accessible=False), VPC endpoints must be created and associated with the subnets.
 
 #### Deploying the environment 
 
