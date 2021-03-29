@@ -12,15 +12,17 @@
 - [Orbit Manifest Guide](Manifest-Guide)  
 - [CLI Guide](CLI%20Commands)
 - [Administrative Teams](Administrative-Teams) 
+- [Prepare user local access](Configure-User-Local-Access)
 
 ## For Users
+
 - [Your Team Guide](team-guide)
 - [Performing data analysis in your notebook](data-analysis)
 - [Running and Scheduling tasks as containers](Running-and-Scheduling-tasks-as-containers)
 - [Building your docker images](build-image)
 - [Connecting to Redshift](redshift)
 - [Connecting EBS Volumes](ebs)
-
+- [Working remotely with local workspace](Local-Development-with-remote-container-code-sync)
 
 ## Plugins
 - [Built-in Plugin directory](plugins) 
