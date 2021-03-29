@@ -45,3 +45,28 @@ Run ``` kubectl get pods ```. If everything went well, you should be able to see
    ``` kubectl edit -n kube-system configmap/aws-auth ```
 
 2. 
+
+## Create a role policy for the users
+
+Sample policy:
+
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "VisualEditor0",
+            "Effect": "Allow",
+            "Action": "eks:DescribeCluster",
+            "Resource": "*"
+        },
+        {
+            "Sid": "VisualEditor1",
+            "Effect": "Allow",
+            "Action": "sts:AssumeRole",
+            "Resource": "<ARN OF YOUR ROLE>"
+        }
+    ]
+}
+```
+
