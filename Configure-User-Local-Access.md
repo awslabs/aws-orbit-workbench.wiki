@@ -14,7 +14,7 @@ Orbit Environment Administrators should follow these steps to allow users to acc
    {
          "Effect": "Allow",
          "Principal": {
-           "AWS": <YOUR ROLE ARN>
+           "AWS": <YOUR_ROLE_ARN>
          },
          "Action": "sts:AssumeRole"
    },
