@@ -22,7 +22,7 @@
 - [Building your docker images](build-image)
 - [Connecting to Redshift](redshift)
 - [Connecting EBS Volumes](ebs)
-- [Working remotely with local workspace](Local-Development-with-remote-container-code-sync)
+- [Working remotely with local workspace](Local-development-with-remote-container-file-sync)
 
 ## Plugins
 - [Built-in Plugin directory](plugins) 
