@@ -22,7 +22,7 @@ The TEAM_ROLE is the role name that you can find in your notebook under the Team
 
 ## Test the connection to your team space
 
-Run ``` kubectl get pods ```. If everything went well, you should be able to see pods running in your orbit namespace
+Run ``` kubectl get pods -n <your team name>```. If everything went well, you should be able to see pods running in your orbit namespace
 
 ## Sync your file with _kubectl_ or _devspace_
 
