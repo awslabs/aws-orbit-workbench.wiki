@@ -49,7 +49,7 @@ B) Deploying Foundation with internet access
 
 #### Deploying the environment 
 
-After defining a deployment manifest (see [Example Manifest](example_manifest.yaml)), run the following command: 
+After defining a deployment manifest (see [Example Manifest](https://raw.githubusercontent.com/awslabs/aws-orbit-workbench/main/samples/manifests/demo/manifest.yaml)), run the following command: 
 This command deploys your environment that includes the EKS cluster and all other shared resources required for 
 your teams to operate.  
    ```
