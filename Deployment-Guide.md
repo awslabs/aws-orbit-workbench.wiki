@@ -21,14 +21,16 @@ for production accounts, where more AWS Well-Architected controls should be depl
 3. Access to an AWS account with an IAM role that has at least the permissions to deploy the foundation and cdk tool kit resources.
 > Note: Use the CFN template checked into samples
 
-**IMPORTANT: If you want to allow access to internet from your environment, and do not have security concern with this , you should deploy the foundation using step B, otherwise use step A which will deploy isolated subnets and a set of VPC endpoints to allow secured access to AWS services (There are limitations on where these can be deployed base on supported regions for the VPC endpoints). **
+**IMPORTANT: If you want to allow access to internet from your environment, and do not have security concern with this , you should deploy the foundation using step B, otherwise use step A which will deploy isolated subnets and a set of VPC endpoints to allow secured access to AWS services (There are limitations on where these can be deployed base on supported regions for the VPC endpoints).**
 
-A) ### Deploying Foundation without internet access 
+A) Deploying Foundation without internet access
    ```
    $ orbit deploy foundation -n dev-env --no-internet-accessibility
    ```       
 
-B) ### Deploying Foundation with internet access 
+   --------  OR --------
+
+B) Deploying Foundation with internet access
    ```
    $ orbit deploy foundation -n dev-env --internet-accessiblity
    ```     
