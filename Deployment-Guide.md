@@ -74,7 +74,7 @@ The following command will create the new teams:
    $ orbit deploy teams -f manifest.yaml
    ```   
 
-It can take about 10-30 min to deploy your environment which can vary base on your team configurations.
+It can take about 10-30 min to deploy your team which can vary base on your team configurations.
 
 
 #### Destroying your team(s)   
