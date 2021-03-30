@@ -12,7 +12,7 @@ sudo chmod 755 /usr/local/bin/kubectl
 
 ## Point your local kubectl to the cluster
 
-Assume the IAM role or user that you have used to install the Orbit Env with and execute the following command to set your Kube context to your cluster:
+Assume the IAM role or user that you were provided with the AWS account access. Then execute the following command to set your Kube context to your cluster:
 
 ```
 aws eks update-kubeconfig --name orbit-dev-env --role-arn <TEAM_ROLE_ARN> --region <YOUR CLUSTER REGION>
