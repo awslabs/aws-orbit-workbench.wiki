@@ -20,6 +20,9 @@ aws eks update-kubeconfig --name orbit-dev-env --role-arn <TEAM_ROLE_ARN> --regi
 
 The TEAM_ROLE is the role name that you can find in your notebook under the Team Side panel plugin, security category, property 'EksPodRoleArn' , for example : "arn:aws:iam::495869084367:role/orbit-dev-env-lake-user-role"
 
+## Test the connection to your team space
+
+Run ``` kubectl get pods ```. If everything went well, you should be able to see pods running in your orbit namespace
 
 ## Sync your file with _kubectl_ or _devspace_
 
