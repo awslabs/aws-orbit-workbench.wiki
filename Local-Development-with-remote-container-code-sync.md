@@ -1,6 +1,25 @@
-## Attach the policy your admin created to your IAM role/user
+## Make sure that your role can assume the team space role you belong to.
 
 Checkout the last step in [Admin Guide](https://github.com/awslabs/aws-orbit-workbench/wiki/Configure-User-Local-Access) 
+
+## Install kubectl
+
+```
+sudo curl -k -sS -O https://amazon-eks.s3.us-west-2.amazonaws.com/1.19.6/2021-01-05/bin/linux/amd64/kubectl
+sudo mv kubectl /usr/local/bin
+sudo chmod 755 /usr/local/bin/kubectl
+```
+
+## Point your local kubectl to the cluster
+
+Assume the IAM role or user that you have used to install the Orbit Env with and execute the following command to set your Kube context to your cluster:
+
+```
+aws eks update-kubeconfig --name orbit-dev-env --role-arn <TEAM_ROLE_ARN> --region <YOUR CLUSTER REGION>
+```
+
+The TEAM_ROLE is the role name that you can find in your notebook under the Team Side panel plugin, security category, property 'EksPodRoleArn' , for example : "arn:aws:iam::495869084367:role/orbit-dev-env-lake-user-role"
+
 
 ## Sync your file with _kubectl_ or _devspace_
 
@@ -18,7 +37,7 @@ For example:
 
 ```
 export DIR = …
-kubectl cp $DIR lake-user/jupyter-amirbo:/home/jovyan/private/ --no-preserve=true
+kubectl cp $DIR lake-user/jupyter-john:/home/jovyan/private/ --no-preserve=true
 ```
 
 To get your container:
@@ -44,6 +63,6 @@ devspace sync --container-path <container path> --local-path <local path> --name
 For example:
 
 ```
-devspace sync --container-path /home/jovyan/private/python-utils --local-path python-utils --namespace lake-creator --pod jupyter-amirbo
+devspace sync --container-path /home/jovyan/private/python-utils --local-path python-utils --namespace lake-creator --pod jupyter-john
 ```
 
