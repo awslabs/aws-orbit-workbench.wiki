@@ -19,3 +19,18 @@ Orbit Environment Administrators should follow these steps to allow users to acc
          "Action": "sts:AssumeRole"
    },
    ```
+
+## Create a role policy for the users
+Sample policy:
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "VisualEditor0",
+            "Effect": "Allow",
+            "Action": "eks:DescribeCluster",
+            "Resource": "<Your Orbit EKS Cluster ARN>"
+        }
+    ]
+}
+The Orbit EKS Cluster ARN can be found in the EKS Console under configuration tab / Details : Cluster ARN.
