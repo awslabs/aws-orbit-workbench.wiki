@@ -14,7 +14,7 @@ Orbit Environment Administrators should follow these steps to allow users to acc
    {
          "Effect": "Allow",
          "Principal": {
-           "AWS": <YOUR_ROLE_ARN>
+           "AWS": "<YOUR_ROLE_ARN>"
          },
          "Action": "sts:AssumeRole"
    },
@@ -22,6 +22,7 @@ Orbit Environment Administrators should follow these steps to allow users to acc
 
 ## Create a role policy for the users
 Sample policy:
+```json
 {
     "Version": "2012-10-17",
     "Statement": [
@@ -33,4 +34,5 @@ Sample policy:
         }
     ]
 }
+```
 The Orbit EKS Cluster ARN can be found in the EKS Console under configuration tab / Details : Cluster ARN.
