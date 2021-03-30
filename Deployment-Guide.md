@@ -18,8 +18,15 @@ for production accounts, where more AWS Well-Architected controls should be depl
    $ pip install aws-orbit
    ```   
 
-3. Access to an AWS account with an IAM role that has at least the permissions to deploy the foundation and cdk tool kit resources.
-> Note: Use the CFN template checked into samples
+3. Access to an AWS account with an IAM role that has at least the permissions to deploy the foundation and cdk tool kit resources.   
+
+4. Download the demo directory from the orbit source bundle, which contains sample manifest files used in this walk through.
+   ```
+   $ curl -L -o orbit.zip https://github.com/awslabs/aws-orbit-workbench/archive/main.zip
+   $ unzip main.zip
+   $ cd aws-orbit*/samples/manifests/demo
+   ```   
+
 
 **IMPORTANT: If you want to allow access to internet from your environment, and do not have security concern with this , you should deploy the foundation using step B, otherwise use step A which will deploy isolated subnets and a set of VPC endpoints to allow secured access to AWS services (There are limitations on where these can be deployed base on supported regions for the VPC endpoints).**
 
