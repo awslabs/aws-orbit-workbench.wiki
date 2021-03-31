@@ -13,7 +13,7 @@
 - [CLI Guide](CLI%20Commands)
 - [Administrative Teams](Administrative-Teams) 
 - [Prepare user local access](Configure-User-Local-Access)
-- [Plugin Installation]
+- [Plugin Installation](Plugin-Installation)
 
 ## For Users
 
