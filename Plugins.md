@@ -1,0 +1,1 @@
+Orbit plugins are individual python modules published to PyPi, can be installed to local python environment using pip. 
