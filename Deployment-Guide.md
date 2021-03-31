@@ -23,7 +23,7 @@ for production accounts, where more AWS Well-Architected controls should be depl
 4. Download the demo directory from the orbit source bundle, which contains sample manifest files used in this walk through.
    ```
    $ curl -L -o orbit.zip https://github.com/awslabs/aws-orbit-workbench/archive/main.zip
-   $ unzip main.zip
+   $ unzip orbit.zip
    $ cd aws-orbit*/samples/manifests/demo
    ```   
 
