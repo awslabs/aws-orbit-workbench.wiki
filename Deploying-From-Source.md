@@ -53,6 +53,12 @@ _As a prerequisite, you will need AWS Account credentials configured for the AWS
 
 7. Deploy the Orbit Environment Stacks
 
+   In the steps below, modify the .yaml file used for deployment with the following configuration to access the CodeArtifact configured in step 3:
+   ```
+   CodeartifactDomain: aws-orbit
+   CodeartifactRepository: python-repository
+   ```
+
    _The username/password here are for Dockerhub to avoid throttles_
    ```
    cd ../samples/manifests/plugins
