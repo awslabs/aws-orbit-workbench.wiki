@@ -42,7 +42,7 @@ A) Deploying Foundation without internet access
 
 B) Deploying Foundation with internet access
    ```
-   $ orbit deploy foundation -n dev-env --internet-accessiblity
+   $ orbit deploy foundation -n dev-env --internet-accessibility
    ```     
 
 > Note: Feel free to use `--debug` for orbit commands during deployment.   
