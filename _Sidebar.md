@@ -3,6 +3,7 @@
 # Table Of Contents
 
 - [Home](Home)
+- [Quick Demo Deployment](Quick-Demo-Deployment)
 - [Architecture](Architecture)
 - [Usage Architecture](Orbit-Notebook-Usage)
 
