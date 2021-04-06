@@ -30,3 +30,18 @@ Once the cloudformation completes, the code pipeline names 'Orbit_Demo_Deploy' w
   - Click on the `Add to group` button
     - Add the user to `demo-lake-creator`. Click on `Add to group`
     - Add the user to `demo-lake-user`. Click on `Add to group`
+
+## Landing Page
+### Go to the Systems Manager console
+- Click on `Parameter Store` on the left-hand side menu
+- Click on the parameter called `/orbit/demo/context`
+- Search for the `LandingPageUrl` key
+  - You should see something like this:
+  ```
+    "LandingPageUrl": "http://aea06eb3c2bab312ff3429f329e30bf-1108639424.us-east-1.elb.amazonaws.com"
+  ```
+  - Open the link
+  - Enter the username you created and the temp password you will have received in your email
+    - You will be prompted to change the password. Password requires, uppercase and lowercase letters, numbers, symbols, minimum 8 characters
+  - Click on the icon to the right of Lake Creator
+  - Click on `Start My Server`
