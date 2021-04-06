@@ -2,15 +2,17 @@
 
 - Get the cloudformation for the pipeline:
 
-'''curl -LJO https://raw.githubusercontent.com/awslabs/aws-orbit-workbench/main/demo_pipeline.yaml -o demo_pipeline.yaml'''
+`curl -LJO https://raw.githubusercontent.com/awslabs/aws-orbit-workbench/main/demo_pipeline.yaml -o demo_pipeline.yaml`
 
 - Deploy the pipeline 
 
-'''aws cloudformation deploy --template-file demo_pipeline.yaml --stack-name orbit-demo --capabilities CAPABILITY_IAM --parameter-overrides Branch=main EnvName=demo-env Version=<orbit version> K8AdminRole=<admin role name> GitHubOAuthToken=<your oauth token>'''
+`aws cloudformation deploy --template-file demo_pipeline.yaml --stack-name orbit-demo --capabilities CAPABILITY_IAM --parameter-overrides Branch=main EnvName=demo-env Version=<orbit version> K8AdminRole=<admin role name> GitHubOAuthToken=<your oauth token>`
 
 e.g.,
-aws cloudformation deploy --template-file demo_pipeline.yaml --stack-name orbit-demo --capabilities CAPABILITY_IAM --parameter-overrides Branch=main EnvName=demo-env Version=0.14.2 K8AdminRole=Admin GitHubOAuthToken=ghp_Vxxxxxxxxxx
+`aws cloudformation deploy --template-file demo_pipeline.yaml --stack-name orbit-demo --capabilities CAPABILITY_IAM --parameter-overrides Branch=main EnvName=demo-env Version=0.14.2 K8AdminRole=Admin GitHubOAuthToken=ghp_Vxxxxxxxxxx`
 
+
+Once the cloudformation completes, the code pipeline names 'Orbit_Demo_Deploy' will start running (and the 'Orbit_Demo_Destroy' will fail and thats ok). It will take 1-2h to fully deploy the demo.
 
 ## Create a login user
 ### Go to the Cognito console
