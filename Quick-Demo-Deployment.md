@@ -38,7 +38,7 @@ Once the cloudformation completes, the code pipeline names 'Orbit_Demo_Deploy' w
 - Search for the `LandingPageUrl` key
   - You should see something like this:
   ```
-    "LandingPageUrl": "http://aea06eb3c2bab312ff3429f329e30bf-1108639424.us-east-1.elb.amazonaws.com"
+    "LandingPageUrl": "http://aea06eb3c2bab312ff3429f329e30bf-423423421.us-east-1.elb.amazonaws.com"
   ```
   - Open the link
   - Enter the username you created and the temp password you will have received in your email
