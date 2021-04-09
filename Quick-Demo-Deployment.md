@@ -45,3 +45,7 @@ Once the cloudformation completes, the code pipeline names 'Orbit_Demo_Deploy' w
     - You will be prompted to change the password. Password requires, uppercase and lowercase letters, numbers, symbols, minimum 8 characters
   - Click on the icon to the right of Lake Creator
   - Click on `Start My Server`
+
+## Demo notebooks execution
+- Navigate to demo notebook. Path - /shared/samples/notebooks/Z-Tests/demo-notebook.ipynb
+- Execute the cells sequentially to trigger the lake-creator, admin and lake-user notebooks.
