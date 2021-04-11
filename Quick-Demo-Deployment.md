@@ -48,4 +48,4 @@ Once the cloudformation completes, the code pipeline names 'Orbit_Demo_Deploy' w
 
 ## Demo notebooks execution
 - Navigate to demo notebook. Path - /shared/samples/notebooks/Z-Tests/demo-notebook.ipynb
-- Execute the cells sequentially to trigger the lake-creator, admin and lake-user notebooks.
+- Execute all the cells sequentially to trigger the lake-creator, admin and lake-user notebooks.
