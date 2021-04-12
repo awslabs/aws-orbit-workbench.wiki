@@ -19,7 +19,7 @@ It will take 1-2h to fully deploy the demo. Continue below after the pipeline co
 ## Create a login user
 ### Go to the Cognito console
 - Click on `Manage User Pools`
-- Click on `orbit-dev-env-user-pool`
+- Click on `orbit-dev-fndn-user-pool`
 - Click on `Users and Groups` at the top of the left-hand side menu
 - Click on `Create user`
   - Enter a username e.g. `orbit`
@@ -30,13 +30,13 @@ It will take 1-2h to fully deploy the demo. Continue below after the pipeline co
       - You should get an email with a temp password within a minute
 - Click on the newly created user
   - Click on the `Add to group` button
-    - Add the user to `demo-lake-creator`. Click on `Add to group`
-    - Add the user to `demo-lake-user`. Click on `Add to group`
+    - Add the user to `lake-creator`. Click on `Add to group`
+    - Add the user to `lake-user`. Click on `Add to group`
 
 ## Landing Page
 ### Go to the Systems Manager console
 - Click on `Parameter Store` on the left-hand side menu
-- Click on the parameter called `/orbit/demo/context`
+- Click on the parameter called `/orbit/demo-env/context`
 - Search for the `LandingPageUrl` key
   - You should see something like this:
   ```
