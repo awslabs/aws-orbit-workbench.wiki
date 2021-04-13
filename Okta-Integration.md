@@ -152,8 +152,8 @@ Under Enabled Identity Providers, select the Okta and Cognito User Pool check bo
 * Add two new attributes in the root level:
 
 ```yaml
-external-idp: okta
-external-idp-label: OKTA
+CognitoExternalProvider: okta
+CognitoExternalProviderLabel: OKTA
 ```
 
 * Deploy:
