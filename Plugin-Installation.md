@@ -12,3 +12,7 @@ List of plugins and respective pip install command.
 > `pip install aws-orbit-custom-cfn`
 * Hello World 
 > `pip install aws-orbit-hello-world`
+
+
+
+Using plugin files (example - [lake-creator plugin](https://github.com/awslabs/aws-orbit-workbench/blob/main/samples/manifests/demo/lake-creator-plugins.yaml) declare the plugin requirement for a team. The declaration includes pluginid, plugin module name and parameters.
