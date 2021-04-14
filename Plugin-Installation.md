@@ -15,4 +15,4 @@ List of plugins and respective pip install command.
 
 
 
-Using plugin files (example - [lake-creator plugin](https://github.com/awslabs/aws-orbit-workbench/blob/main/samples/manifests/demo/lake-creator-plugins.yaml) declare the plugin requirement for a team. The declaration includes pluginid, plugin module name and parameters.
+Using plugin files (example - [lake-creator plugin](https://github.com/awslabs/aws-orbit-workbench/blob/main/samples/manifests/demo/lake-creator-plugins.yaml) declare the plugin requirement for a team (example lake-creator team[https://github.com/awslabs/aws-orbit-workbench/blob/main/samples/manifests/demo/manifest.yaml#L41]). The declaration includes pluginid, plugin module name and parameters.
