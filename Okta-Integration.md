@@ -163,3 +163,22 @@ CognitoExternalProviderLabel: OKTA
 You should see a 'Sign in with Okta' button on the landing page
 
 <!---![Landing Page](https://github.com/awslabs/aws-orbit-workbench/blob/main/docs/_static/okta/landing-page.png?raw=true "Landing Page")--->
+
+
+## 9 - Map Cognito groups to Okta groups
+* Go to your Cognito console
+  * On the left click `General settings` > `Users and groups`
+  * Select the `Groups` tab
+    * You will need these group names for the next step
+
+* Go to your Okta console
+  * On the left, click on Directory > Groups
+  * Click on the `All` tab and click on `Add Group`
+    * Add a group name that matches exactly the group name in Cognito Groups from the previous step
+* On the left, go to `Directory` > `People`
+  * Select the user you want to add to a group
+  * Click on the `Groups` tab
+    * Add the group from the Groups search bar
+
+## 10 - Sign in
+* Go back to your landing page and click on `Sign in with Okta`. You should see the Lake Creator and Lake user groups
