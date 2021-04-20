@@ -1,5 +1,11 @@
 ## Deploy the demo pipeline
 
+- Create an Admin role
+  - In IAM, create a new role. 
+  - On the 'Select type of trusted entity' page, select `Codebuild`.
+  - On the 'Permissions' page, select `AdministrativeAccess`
+  - Give the role a name, it will be mapped below to the K8AdminRole parameter
+
 - Get the cloudformation for the pipeline:
 
 `curl -LJO https://raw.githubusercontent.com/awslabs/aws-orbit-workbench/main/demo_pipeline.yaml -o demo_pipeline.yaml`
