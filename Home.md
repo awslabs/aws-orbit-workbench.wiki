@@ -10,4 +10,4 @@
 
 Orbit Workbench is an open framework for building team-based secured data environment. Orbit workbench is built on Kubernetes using Amazon Managed Kubernetes Service (EKS), and provides both a command line tool for rapid deployment as well as Python SDK, Jupyter Plugins and more to accelerate data analysis and ML by integration with AWS analytics services such as Amazon Redshift, Amazon Athena, Amazon EMR, Amazon SageMaker and more. 
 
-For further introduction, documentation and tutorials, please check [Orbit official website](https://awslabs.github.io/aws-orbit-workbench/tutorial/).
+For further introduction, documentation and tutorials, please check [Orbit Workbench official website](https://awslabs.github.io/aws-orbit-workbench/tutorial/).
