@@ -1,1 +1,1 @@
-The wiki content has been moved. For further introduction, documentation and tutorials, please check [Orbit Workbench official website](https://awslabs.github.io/aws-orbit-workbench/tutorial/).
+The wiki content has been moved to [Orbit Workbench official website](https://awslabs.github.io/aws-orbit-workbench/tutorial/).
